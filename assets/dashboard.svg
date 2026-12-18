@@ -19,12 +19,11 @@
 <text x="840" y="245" fill="#8b949e" font-size="12" font-weight="bold" font-family="Arial, Helvetica, sans-serif">TOTAL FORKS</text>
 <text x="840" y="287" fill="#f0883e" font-size="29" font-weight="bold" font-family="Arial, Helvetica, sans-serif">5</text>
 <text x="55" y="270" fill="#e6edf3" font-size="17" font-weight="bold" font-family="Arial, Helvetica, sans-serif">CONTRIBUTION ACTIVITY</text>
-<text x="55" y="290" fill="#8b949e" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">505 contributions in the last year</text>
+<text x="55" y="290" fill="#8b949e" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">508 contributions in the last year</text>
 <text x="25" y="310" fill="#8b949e" font-size="9" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Mon</text>
 <text x="25" y="342" fill="#8b949e" font-size="9" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Wed</text>
 <text x="25" y="374" fill="#8b949e" font-size="9" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Fri</text>
 <text x="25" y="406" fill="#8b949e" font-size="9" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Sun</text>
-<rect x="65" y="348" width="12" height="12" rx="3" fill="#006d32"><title>2025-12-18: 5 contributions</title></rect>
 <rect x="65" y="364" width="12" height="12" rx="3" fill="#21262d"><title>2025-12-19: 0 contributions</title></rect>
 <rect x="65" y="380" width="12" height="12" rx="3" fill="#21262d"><title>2025-12-20: 0 contributions</title></rect>
 <rect x="81" y="396" width="12" height="12" rx="3" fill="#21262d"><title>2025-12-21: 0 contributions</title></rect>
@@ -360,9 +359,9 @@
 <rect x="833" y="300" width="12" height="12" rx="3" fill="#21262d"><title>2026-11-16: 0 contributions</title></rect>
 <rect x="833" y="316" width="12" height="12" rx="3" fill="#21262d"><title>2026-11-17: 0 contributions</title></rect>
 <rect x="833" y="332" width="12" height="12" rx="3" fill="#21262d"><title>2026-11-18: 0 contributions</title></rect>
-<rect x="833" y="348" width="12" height="12" rx="3" fill="#26a641"><title>2026-11-19: 8 contributions</title></rect>
+<rect x="833" y="348" width="12" height="12" rx="3" fill="#26a641"><title>2026-11-19: 9 contributions</title></rect>
 <rect x="833" y="364" width="12" height="12" rx="3" fill="#39d353"><title>2026-11-20: 13 contributions</title></rect>
-<rect x="833" y="380" width="12" height="12" rx="3" fill="#0e4429"><title>2026-11-21: 1 contributions</title></rect>
+<rect x="833" y="380" width="12" height="12" rx="3" fill="#0e4429"><title>2026-11-21: 2 contributions</title></rect>
 <rect x="849" y="396" width="12" height="12" rx="3" fill="#006d32"><title>2026-11-22: 3 contributions</title></rect>
 <rect x="849" y="300" width="12" height="12" rx="3" fill="#26a641"><title>2026-11-23: 6 contributions</title></rect>
 <rect x="849" y="316" width="12" height="12" rx="3" fill="#0e4429"><title>2026-11-24: 1 contributions</title></rect>
@@ -383,13 +382,14 @@
 <rect x="881" y="332" width="12" height="12" rx="3" fill="#006d32"><title>2026-12-09: 3 contributions</title></rect>
 <rect x="881" y="348" width="12" height="12" rx="3" fill="#0e4429"><title>2026-12-10: 2 contributions</title></rect>
 <rect x="881" y="364" width="12" height="12" rx="3" fill="#0e4429"><title>2026-12-11: 2 contributions</title></rect>
-<rect x="881" y="380" width="12" height="12" rx="3" fill="#0e4429"><title>2026-12-12: 2 contributions</title></rect>
+<rect x="881" y="380" width="12" height="12" rx="3" fill="#006d32"><title>2026-12-12: 3 contributions</title></rect>
 <rect x="897" y="396" width="12" height="12" rx="3" fill="#006d32"><title>2026-12-13: 5 contributions</title></rect>
 <rect x="897" y="300" width="12" height="12" rx="3" fill="#0e4429"><title>2026-12-14: 1 contributions</title></rect>
 <rect x="897" y="316" width="12" height="12" rx="3" fill="#0e4429"><title>2026-12-15: 2 contributions</title></rect>
 <rect x="897" y="332" width="12" height="12" rx="3" fill="#0e4429"><title>2026-12-16: 1 contributions</title></rect>
-<rect x="897" y="348" width="12" height="12" rx="3" fill="#21262d"><title>2026-12-17: 0 contributions</title></rect>
-<rect x="897" y="364" width="12" height="12" rx="3" fill="#21262d"><title>2026-12-18: 0 contributions</title></rect>
+<rect x="897" y="348" width="12" height="12" rx="3" fill="#006d32"><title>2026-12-17: 3 contributions</title></rect>
+<rect x="897" y="364" width="12" height="12" rx="3" fill="#0e4429"><title>2026-12-18: 2 contributions</title></rect>
+<rect x="897" y="380" width="12" height="12" rx="3" fill="#21262d"><title>2026-12-19: 0 contributions</title></rect>
 <text x="745" y="440" fill="#8b949e" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Less</text>
 <rect x="790" y="430" width="12" height="12" rx="3" fill="#21262d" />
 <rect x="810" y="430" width="12" height="12" rx="3" fill="#0e4429" />
@@ -398,44 +398,44 @@
 <rect x="870" y="430" width="12" height="12" rx="3" fill="#39d353" />
 <text x="900" y="440" fill="#8b949e" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">More</text>
 <text x="55" y="525" fill="#e6edf3" font-size="17" font-weight="bold" font-family="Arial, Helvetica, sans-serif">TOP LANGUAGES</text>
-<rect x="55" y="550" width="188.18" height="12" rx="3" fill="#58a6ff" />
-<rect x="243.1818181818182" y="550" width="167.27" height="12" rx="3" fill="#bc8cff" />
-<rect x="410.4545454545455" y="550" width="20.91" height="12" rx="3" fill="#39d353" />
-<rect x="431.36363636363643" y="550" width="20.91" height="12" rx="3" fill="#f0883e" />
-<rect x="452.27272727272737" y="550" width="20.91" height="12" rx="3" fill="#f778ba" />
-<rect x="473.1818181818183" y="550" width="20.91" height="12" rx="3" fill="#79c0ff" />
-<rect x="494.09090909090924" y="550" width="20.91" height="12" rx="3" fill="#d2a8ff" />
+<rect x="55" y="550" width="200.00" height="12" rx="3" fill="#58a6ff" />
+<rect x="255.0" y="550" width="160.00" height="12" rx="3" fill="#bc8cff" />
+<rect x="415.0" y="550" width="20.00" height="12" rx="3" fill="#39d353" />
+<rect x="435.0" y="550" width="20.00" height="12" rx="3" fill="#f0883e" />
+<rect x="455.0" y="550" width="20.00" height="12" rx="3" fill="#f778ba" />
+<rect x="475.0" y="550" width="20.00" height="12" rx="3" fill="#79c0ff" />
+<rect x="495.0" y="550" width="20.00" height="12" rx="3" fill="#d2a8ff" />
 <circle cx="60" cy="586" r="5" fill="#58a6ff" />
-<text x="73" y="590" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">HTML  40.9%</text>
+<text x="73" y="590" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">HTML  43.5%</text>
 <circle cx="300" cy="586" r="5" fill="#bc8cff" />
-<text x="313" y="590" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Python  36.4%</text>
+<text x="313" y="590" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Python  34.8%</text>
 <circle cx="60" cy="614" r="5" fill="#39d353" />
-<text x="73" y="618" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">CSS  4.5%</text>
+<text x="73" y="618" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">CSS  4.3%</text>
 <circle cx="300" cy="614" r="5" fill="#f0883e" />
-<text x="313" y="618" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">PLpgSQL  4.5%</text>
+<text x="313" y="618" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">PLpgSQL  4.3%</text>
 <circle cx="60" cy="642" r="5" fill="#f778ba" />
-<text x="73" y="646" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">JavaScript  4.5%</text>
+<text x="73" y="646" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">JavaScript  4.3%</text>
 <circle cx="300" cy="642" r="5" fill="#79c0ff" />
-<text x="313" y="646" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Jupyter Notebook  4.5%</text>
+<text x="313" y="646" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Jupyter Notebook  4.3%</text>
 <circle cx="60" cy="670" r="5" fill="#d2a8ff" />
-<text x="73" y="674" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Java  4.5%</text>
+<text x="73" y="674" fill="#e6edf3" font-size="12" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Java  4.3%</text>
 <text x="600" y="525" fill="#e6edf3" font-size="17" font-weight="bold" font-family="Arial, Helvetica, sans-serif">RECENT REPOSITORIES</text>
 <rect x="600" y="533" width="445" height="56" rx="9" fill="#111820" stroke="#30363d" />
-<text x="617" y="555" fill="#58a6ff" font-size="13" font-weight="bold" font-family="Arial, Helvetica, sans-serif">practice</text>
+<text x="617" y="555" fill="#58a6ff" font-size="13" font-weight="bold" font-family="Arial, Helvetica, sans-serif">ProjectPartner</text>
 <text x="617" y="573" fill="#8b949e" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">No description provided</text>
-<text x="617" y="589" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Python  |  ★ 0  |  Forks 0</text>
+<text x="617" y="589" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">HTML  |  ★ 1  |  Forks 0</text>
 <rect x="600" y="598" width="445" height="56" rx="9" fill="#111820" stroke="#30363d" />
-<text x="617" y="620" fill="#58a6ff" font-size="13" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Value_Added_Assignment_1</text>
+<text x="617" y="620" fill="#58a6ff" font-size="13" font-weight="bold" font-family="Arial, Helvetica, sans-serif">practice</text>
 <text x="617" y="638" fill="#8b949e" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">No description provided</text>
-<text x="617" y="654" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">CSS  |  ★ 0  |  Forks 0</text>
+<text x="617" y="654" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Python  |  ★ 0  |  Forks 0</text>
 <rect x="600" y="663" width="445" height="56" rx="9" fill="#111820" stroke="#30363d" />
-<text x="617" y="685" fill="#58a6ff" font-size="13" font-weight="bold" font-family="Arial, Helvetica, sans-serif">pattern-printing</text>
+<text x="617" y="685" fill="#58a6ff" font-size="13" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Value_Added_Assignment_1</text>
 <text x="617" y="703" fill="#8b949e" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">No description provided</text>
-<text x="617" y="719" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Python  |  ★ 0  |  Forks 0</text>
+<text x="617" y="719" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">CSS  |  ★ 0  |  Forks 0</text>
 <rect x="600" y="728" width="445" height="56" rx="9" fill="#111820" stroke="#30363d" />
-<text x="617" y="750" fill="#58a6ff" font-size="13" font-weight="bold" font-family="Arial, Helvetica, sans-serif">ProjectPartner</text>
+<text x="617" y="750" fill="#58a6ff" font-size="13" font-weight="bold" font-family="Arial, Helvetica, sans-serif">pattern-printing</text>
 <text x="617" y="768" fill="#8b949e" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">No description provided</text>
-<text x="617" y="784" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Other  |  ★ 1  |  Forks 0</text>
+<text x="617" y="784" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Python  |  ★ 0  |  Forks 0</text>
 <line x1="55" y1="810" x2="1045" y2="810" stroke="#30363d" />
 <text x="55" y="835" fill="#8b949e" font-size="11" font-weight="normal" font-family="Arial, Helvetica, sans-serif">Generated automatically with GitHub Actions</text>
 <text x="1045" y="835" fill="#58a6ff" font-size="11" font-weight="normal" font-family="Arial, Helvetica, sans-serif">github.com/parthd45</text>
